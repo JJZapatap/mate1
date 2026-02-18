@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lim version="5.6.4">
+    <config>
+        <recursos>recursos</recursos>
+        <idioma>0</idioma>
+        <licencia></licencia>
+        <corfondo>ffffff</corfondo>
+        <corbanda>FF8000</corbanda>
+        <cornavega>FF8000</cornavega>
+        <cormensaxes>000000</cormensaxes>
+        <cortexto>000000</cortexto>
+        <titulo>Operaciones Básicas</titulo>
+        <subtitulo>Sumas y Restas</subtitulo>
+        <autor>José Javier Zapata</autor>
+        <logo>tools.png</logo>
+        <informe>1</informe>
+        <botonson>1</botonson>
+        <maximizar>1</maximizar>
+        <desordenar>0</desordenar>
+        <correcto son="" modo="1" >Felicitaciones</correcto>
+        <incorrecto son="" modo="1" >Sigue Intentando..!</incorrecto>
+    </config>
+    <libro>
+        <paxina id="1" >
+              <tipo>2</tipo>
+              <imaxe posx="0" posy="18">Diapositiva1.JPG</imaxe>
+              <texto posx="87" posy="194" ancho="193" largo="101"><![CDATA[
+<p align="center">
+<font color="#FF8000" face="Arial" size="24"><b></b><br>
+</font></p>
+]]></texto>
+              <ctexto>000000</ctexto>
+              <chtml>1</chtml>
+        </paxina>
+        <paxina id="2" >
+              <tipo>2</tipo>
+              <imaxe posx="0" posy="-4">Diapositiva2.JPG</imaxe>
+        </paxina>
+        <paxina id="3" >
+              <tipo>33</tipo>
+              <modo>0</modo>
+              <forma>0</forma>
+              <numero>3</numero>
+              <numero>3</numero>
+        </paxina>
+        <paxina id="4" >
+              <tipo>33</tipo>
+              <modo>0</modo>
+              <forma>0</forma>
+              <numero>4</numero>
+              <numero>4</numero>
+        </paxina>
+    </libro>
+</lim>
